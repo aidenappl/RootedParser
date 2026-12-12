@@ -1,6 +1,6 @@
 module github.com/aidenappl/rootedparser
 
-go 1.23.4
+go 1.26.12
 
 require github.com/schollz/progressbar/v3 v3.18.0
 
